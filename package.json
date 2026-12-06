@@ -1,0 +1,15 @@
+{
+  "name": "save-the-christmas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Save the Christmas - a pixel-art top-down action game (Zelda-like) in Canvas 2D",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "^8.4.0"
+  }
+}
